@@ -4,9 +4,9 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 1.9.7 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.7/ChunbongPlayer_Setup_1.9.7.exe)
+### 👉 [춘봉플레이어 1.9.8 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.8/ChunbongPlayer_Setup_1.9.8.exe)
 
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.7/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.8/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -34,14 +34,27 @@
 
 무료 키는 `CBP1-`, 프리미엄 키는 `CBP2-` 로 시작해요. 무료로 쓰다가 프리미엄 키만 넣어도 바로 열려요. (다시 설치할 필요 없어요)
 
-## 🆕 이번 버전 (1.9.7)
+## 🆕 이번 버전 (1.9.8)
+
+- 🖼 재생창 왼쪽 그림에 "썸네일 LP"가 생겼어요 (관리 화면 [화면 꾸미기] → 🖼 왼쪽 그림)
+    - LP판 가운데 얼굴 없이, 지금 나오는 노래의 썸네일만 판 전체로 빙글빙글 돌아가요
+- 🎤 대기곡을 "신청곡 기반"으로 틀 수 있어요 (관리 화면 [방송] → 🎶 자동 재생)
+    - 지금까지 시청자들이 신청했던 노래 위주로 대기곡이 나와요 (5곡 중 4곡)
+    - 처음 켜면 로그에 남은 예전 신청곡도 천천히 찾아서 모아 둬요
+    - ▶️ 유튜브 기반을 누르면 예전처럼 유튜브에서 찾아서 틀어요
+- 🎼 대기곡 장르를 고를 수 있어요 (발라드 · 아이돌/댄스 · 힙합 · R&B · 인디 · 트로트 · J-POP · 팝송 · OST 등 16가지)
+    - ✨ 자동 = 예전처럼 방금 나온 곡과 비슷한 노래
+- 🆓 무료 신청 모드(별풍선 0개)에서 1인당 1곡 제한을 없앴어요
+    - 다시 제한하고 싶으면 config.json 에 "free_max_pending": 1 처럼 넣으면 돼요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.9.7 업데이트**
 
 - 🖼 프리미엄 "내 그림 넣기"로 왼쪽 그림을 바꿔도, 재생창을 다시 켜면 춘봉이 그림으로 돌아가던 문제를 고쳤어요
     - 보라색이 아닌 색 테마를 쓸 때 생기던 문제예요
 - 색 테마를 빠르게 여러 번 바꾸면 그림 색이 예전 색으로 남던 문제를 고쳤어요
 - 관리 화면에서 버튼 하나가 오류가 나도 연결이 끊기지 않게 했어요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.9.6 업데이트**
 
