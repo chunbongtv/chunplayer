@@ -4,10 +4,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 1.9.12 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.12/ChunbongPlayer_Setup_1.9.12.exe)
+### 👉 [춘봉플레이어 1.9.13 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.13/ChunbongPlayer_Setup_1.9.13.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.12/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.13/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -41,7 +41,17 @@
 
 👉 [무료 · 프리미엄 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (1.9.12)
+## 🆕 이번 버전 (1.9.13)
+
+- 🎤 노래 신청에 노래방 MR이 나오던 문제를 고쳤어요
+    - 예) "!바운디 - 체인소 블러드" 신청 → KY 노래방 반주 영상이 나오던 문제
+    - 노래방 · 반주 · MR · karaoke 영상은 거의 고르지 않아요 (신청할 때 "MR"·"노래방"이라고 쓰면 그대로 찾아 줘요)
+- 🌏 외국 노래를 한글 발음으로 신청해도 원곡을 더 잘 찾아요
+    - 예) "체인소 블러드"로 신청해도 영어 제목 "CHAINSAW BLOOD" 영상을 원곡으로 인정해요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.9.12 업데이트**
 
 - 🎼 대기곡 장르가 제대로 나와요
     - 장르를 고르면 "좋은 날 · 거리에서 · 우주를 줄게" 3곡만 계속 나오던 문제를 고쳤어요
@@ -57,8 +67,6 @@
     - 업데이트하고 노래가 안 나오던 분들 대부분이 OBS 에 작은 독만 넣어 두신 경우였어요 (작은 독엔 유튜브 재생기가 없어요)
     - 이제 OBS 독 주소가 …/dock 이어도 자동으로 관리 화면(유튜브 재생기 + 모든 기능)이 열려요 · 주소는 안 바꿔도 돼요
     - 유튜브 곡 차례인데 관리 화면이 하나도 안 열려 있으면 프로그램이 관리 화면을 알아서 열어 줘요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.9.11 업데이트**
 
