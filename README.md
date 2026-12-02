@@ -4,10 +4,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 1.9.13 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.13/ChunbongPlayer_Setup_1.9.13.exe)
+### 👉 [춘봉플레이어 1.9.14 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.14/ChunbongPlayer_Setup_1.9.14.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.13/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.14/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -41,15 +41,23 @@
 
 👉 [무료 · 프리미엄 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (1.9.13)
+## 🆕 이번 버전 (1.9.14)
+
+- 🖼 왼쪽 그림 "썸네일 LP"가 ⭐ 프리미엄 전용이 됐어요
+    - 무료: 💿 LP판(가운데 춘봉이 얼굴) · 🦁 춘봉이
+    - 프리미엄: 여기에 🖼 썸네일 LP까지
+    - 무료로 썸네일 LP를 쓰던 분은 자동으로 LP판으로 바뀌어요 (프리미엄 키를 넣으면 다시 썸네일 LP로 돌아와요)
+- 📐 레이아웃은 그대로: 무료는 ▭ 가로형, 프리미엄은 ▯ 세로형 · ▬ 미니형 · ◻ 심플형까지
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.9.13 업데이트**
 
 - 🎤 노래 신청에 노래방 MR이 나오던 문제를 고쳤어요
     - 예) "!바운디 - 체인소 블러드" 신청 → KY 노래방 반주 영상이 나오던 문제
     - 노래방 · 반주 · MR · karaoke 영상은 거의 고르지 않아요 (신청할 때 "MR"·"노래방"이라고 쓰면 그대로 찾아 줘요)
 - 🌏 외국 노래를 한글 발음으로 신청해도 원곡을 더 잘 찾아요
     - 예) "체인소 블러드"로 신청해도 영어 제목 "CHAINSAW BLOOD" 영상을 원곡으로 인정해요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.9.12 업데이트**
 
