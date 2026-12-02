@@ -4,10 +4,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 1.9.14 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.14/ChunbongPlayer_Setup_1.9.14.exe)
+### 👉 [춘봉플레이어 1.9.15 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.15/ChunbongPlayer_Setup_1.9.15.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.14/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.15/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -31,7 +31,8 @@
 | | 🆓 무료 | ⭐ 프리미엄 (50,000원) |
 |---|:---:|:---:|
 | 신청곡 · 우선예약 · 유튜브 재생 · 감사 효과 · 순서표 · 대기곡 · 배너 · 업데이트 | ✅ | ✅ |
-| 💿 LP판 / 🦁 DJ 춘봉이 / 썸네일 LP · 테두리 색 12가지 · 배경 진하기 · ▭ 가로형 | ✅ | ✅ |
+| 💿 LP판 / 🦁 DJ 춘봉이 · 테두리 색 12가지 · 배경 진하기 · 움직임 속도 · ▭ 가로형 | ✅ | ✅ |
+| 🖼 **썸네일 LP** (노래 썸네일만 판 전체로 빙글빙글) | | ✅ |
 | 🖼 **내 그림 넣기** (LP판 얼굴 · 왼쪽 그림 · 감사 효과) | | ✅ |
 | 🖌 **배경색** 11가지 + 팔레트로 직접 고르기 | | ✅ |
 | 🔤 **글꼴** 7가지 · 🖍 **글씨 색** · 🎨 **테두리 색 직접 고르기** | | ✅ |
@@ -41,15 +42,23 @@
 
 👉 [무료 · 프리미엄 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (1.9.14)
+## 🆕 이번 버전 (1.9.15)
+
+- 🎉 신청곡 · 우선예약 감사 효과에 새 춘봉이 그림이 나와요
+    - 헤드폰 끼고 신나게 점프하는 춘봉이로 바뀌었어요
+    - ⭐ 프리미엄에서 내 그림을 넣은 분은 그대로 내 그림이 나와요
+- 🎧 왼쪽 그림 "춘봉이"가 새 DJ 춘봉이로 바뀌었어요
+    - 헤드폰 끼고 디제잉판을 돌리는 춘봉이예요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.9.14 업데이트**
 
 - 🖼 왼쪽 그림 "썸네일 LP"가 ⭐ 프리미엄 전용이 됐어요
     - 무료: 💿 LP판(가운데 춘봉이 얼굴) · 🦁 춘봉이
     - 프리미엄: 여기에 🖼 썸네일 LP까지
     - 무료로 썸네일 LP를 쓰던 분은 자동으로 LP판으로 바뀌어요 (프리미엄 키를 넣으면 다시 썸네일 LP로 돌아와요)
 - 📐 레이아웃은 그대로: 무료는 ▭ 가로형, 프리미엄은 ▯ 세로형 · ▬ 미니형 · ◻ 심플형까지
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.9.13 업데이트**
 
