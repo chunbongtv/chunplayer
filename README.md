@@ -4,10 +4,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 1.9.16 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.16/ChunbongPlayer_Setup_1.9.16.exe)
+### 👉 [춘봉플레이어 1.9.18 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.18/ChunbongPlayer_Setup_1.9.18.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.16/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.18/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -42,7 +42,22 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (1.9.16)
+## 🆕 이번 버전 (1.9.18)
+
+- ✏️ 대기 목록에 [✏️ 수정] 버튼이 생겼어요
+    - 신청곡이 이름이 비슷한 다른 노래로 잘못 들어갔을 때, 지우지 않고 바로 고칠 수 있어요
+    - 제목·가수를 고쳐서 다시 찾거나, 유튜브 링크를 붙여 넣으면 후보가 나와요 → [이걸로 바꾸기]
+    - 순서 · 신청자 · 우선예약은 그대로, 틀 노래만 바뀌어요 (신청자 이름을 다시 적을 필요 없어요)
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.9.17 업데이트**
+
+- 🎯 신청곡 찾기가 더 정확해졌어요
+    - 가수 이름을 한 글자 틀려도 (예: "하연우 돌덩이" → 하현우 - 돌덩이) 원래 노래를 찾아요
+    - 예전엔 오타가 나면 엉뚱한 외국 영상이 대신 나올 때가 있었어요
+
+**1.9.16 업데이트**
 
 - 🦁 프로그램 아이콘이 새 춘봉플레이어 아이콘(헤드폰 춘봉이)으로 바뀌었어요
 - ⚡ 더 가벼워졌어요
@@ -54,8 +69,6 @@
     - 다른 폴더에 깔려 있던 예전 춘봉플레이어도 알아서 지워요
     - 설정 · 신청곡 기록 · 라이선스 키 · 내 그림은 그대로 남아요
     - 예전 버전이 켜져 있는 채로 새 버전을 켜면, 예전 것을 끄고 새 버전으로 바뀌어요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.9.15 업데이트**
 
