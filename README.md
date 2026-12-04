@@ -4,10 +4,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.0.0 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.0/ChunbongPlayer_Setup_2.0.0.exe)
+### 👉 [춘봉플레이어 2.0.3 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.3/ChunbongPlayer_Setup_2.0.3.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.0/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.3/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -31,7 +31,13 @@
 <table>
 <tr><td align="center"><img src="docs/design_1.png" width="400" alt="카세트 테이프"><br><b>카세트 테이프</b></td><td align="center"><img src="docs/design_2.png" width="400" alt="크리스마스"><br><b>크리스마스</b></td></tr>
 <tr><td align="center"><img src="docs/design_3.png" width="400" alt="음악 앱 위젯"><br><b>음악 앱 위젯</b></td><td align="center"><img src="docs/design_4.png" width="400" alt="8비트 게임"><br><b>8비트 게임</b></td></tr>
-<tr><td align="center"><img src="docs/design_5.png" width="400" alt="오늘의 신청왕"><br><b>오늘의 신청왕</b></td></tr>
+<tr><td align="center"><img src="docs/design_5.png" width="400" alt="레트로 바이닐"><br><b>레트로 바이닐</b></td><td align="center"><img src="docs/design_6.png" width="400" alt="네온"><br><b>네온</b></td></tr>
+<tr><td align="center"><img src="docs/design_7.png" width="400" alt="글래스"><br><b>글래스</b></td><td align="center"><img src="docs/design_8.png" width="400" alt="사이버 그린"><br><b>사이버 그린</b></td></tr>
+<tr><td align="center"><img src="docs/design_9.png" width="400" alt="별밤 크림"><br><b>별밤 크림</b></td><td align="center"><img src="docs/design_10.png" width="400" alt="오로라"><br><b>오로라</b></td></tr>
+<tr><td align="center"><img src="docs/design_11.png" width="400" alt="레트로 팝"><br><b>레트로 팝</b></td><td align="center"><img src="docs/design_12.png" width="400" alt="밤바다"><br><b>밤바다</b></td></tr>
+<tr><td align="center"><img src="docs/design_13.png" width="400" alt="라벤더"><br><b>라벤더</b></td><td align="center"><img src="docs/design_14.png" width="400" alt="라이언 팝"><br><b>라이언 팝</b></td></tr>
+<tr><td align="center"><img src="docs/design_15.png" width="400" alt="네온 핑크"><br><b>네온 핑크</b></td><td align="center"><img src="docs/design_16.png" width="400" alt="골든 라디오"><br><b>골든 라디오</b></td></tr>
+<tr><td align="center"><img src="docs/design_17.png" width="400" alt="오늘의 신청왕"><br><b>오늘의 신청왕</b></td><td align="center"><img src="docs/design_18.png" width="400" alt="세로형 디자인"><br><b>세로형 디자인</b></td></tr>
 </table>
 
 ## 🆓 무료 · ⭐ PRO
@@ -48,7 +54,7 @@
 | 🖌 **배경색** 11가지 + 팔레트로 직접 고르기 | | ✅ |
 | 🔤 **글꼴** 7가지 · 🖍 **글씨 색** · 🎨 **테두리 색 직접 고르기** | | ✅ |
 | 📐 **레이아웃** ▯ 세로형 · ▬ 미니형 · ◻ 심플형 | | ✅ |
-| ✨ **디자인** 📼 카세트 테이프 · 🎄 크리스마스 · 📱 음악 앱 위젯 · 👾 8비트 게임 | | ✅ |
+| ✨ **가로형 디자인 17가지** 카세트 · 크리스마스 · 음악 앱 · 8비트 · 레트로 바이닐 · 네온 · 글래스 · 사이버 그린 · 별밤 크림 · 오로라 · 레트로 팝 · 밤바다 · 라벤더 · 라이언 팝 · 네온 핑크 · 골든 라디오 | | ✅ |
 | 👑 **오늘의 신청왕** (오늘 가장 많이 신청한 시청자를 노래 창에) | | ✅ |
 | 🧼 **재생창 로고 없이** (CHUNPLAYER · made by 춘봉 표시 숨김) | | ✅ |
 
@@ -56,7 +62,34 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.0.0)
+## 🆕 이번 버전 (2.0.3)
+
+- 💬 신청곡이 없을 때 재생창 신청자 칸에 보일 문구를 직접 쓸 수 있어요 (⚙️ 설정 → 💬 대기곡 때 안내 문구 · 30자까지)
+    - 비워 두면 지금처럼 자동 (예: 별풍 10개 + !제목) · 신청 개수를 0으로 하면 "채팅 !제목" 으로 나와요
+- 🧹 관리 화면이 깔끔해졌어요
+    - 화면 꾸미기가 🎨 색·글꼴 · 📐 모양·디자인 · ⭐ 내 그림 · 🖼 배너 · 👑 신청왕 으로 나뉘어서 한 번에 하나씩 보여요
+    - 작은 설명 글은 숨겨 두고, 오른쪽 위 [❔ 설명 보기]를 누르면 다시 보여요 (마우스를 올려도 보여요)
+    - 버튼 모양 · 크기를 맞추고, 넓은 화면에서는 2단으로 보여요 (OBS 독처럼 좁으면 1단)
+- 📐 관리 화면 꾸미기가 "모양 → 디자인" 순서로 바뀌었어요
+    - ▭ 가로형 · ▯ 세로형 · ◻ 심플형 · ▬ 미니형 중 모양을 먼저 고르고, 그 안에서 디자인을 골라요
+    - ✨ 모든 PRO 디자인을 세로형 · 심플형 · 미니형에서도 쓸 수 있어요 (디자인의 색 · 테두리 · 칸 모양이 입혀져요)
+    - 심플형도 디자인을 고르면 디자인 카드가 깔려서 밝은 디자인도 잘 보여요
+- ▯ 세로형 PRO 디자인 12가지가 생겼어요
+    - 🌸 벚꽃 · 🍨 크림소다 · 💜 사이버 HUD · 📚 빈티지 서재 · 🔮 판타지 아이템창 · 🌊 여름 바다
+    - 🌷 벚꽃 라이트 · 💾 Y2K 퍼플 · 🌙 모노 나이트 · ☀️ 썸머 블루 · 🔵 메탈 플레이어 · ✨ 아케인
+    - 그림 칸 · 제목 · 진행바 · 다음 곡 · 신청자/대기곡 칸이 세로형에 맞게 새로 배치돼요
+    - 가로형 · 심플형 · 미니형에서도 고를 수 있어요 (색 · 테두리 · 칸 모양이 입혀져요)
+- ✨ 가로형 PRO 디자인이 12가지 더 생겼어요 (모두 17가지)
+    - 💎 글래스 · 🟢 사이버 그린 · 🌙 별밤 크림 · 🌠 오로라
+    - 🍒 레트로 팝 · 🌊 밤바다 · 🌿 라벤더 · 🦁 라이언 팝 · 💗 네온 핑크 · 📻 골든 라디오
+    - 📀 레트로 바이닐 · 🌌 네온
+- 🎄 크리스마스 디자인이 새로 바뀌었어요
+    - 빨강·초록 카드, 반짝이는 전구, 리본, 눈 쌓인 바닥과 눈사람
+- 🔧 PRO 디자인의 꾸밈(전구·눈·릴 등)이 곡이 바뀐 뒤 사라지던 문제를 고쳤어요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.0.0 업데이트**
 
 - ✨ PRO 전용 새 디자인 4가지가 생겼어요 (관리 화면 → 꾸미기 → ✨ 디자인)
     - 📼 카세트 테이프 — 라벨에 곡 제목, 테이프 릴이 빙글빙글
@@ -71,8 +104,6 @@
 - ⚠️ 신청이 안 들어갔을 때 안내가 노래 창 자리에 떠요
     - 예전엔 노래 창 위에 따로 겹쳐 떴는데, 이제 노래 창 전체가 잠깐 빨간 안내판으로 바뀌었다가 다시 돌아와요
     - 여러 개가 한꺼번에 오면 하나씩 차례로 보여 줘요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.9.18 업데이트**
 
