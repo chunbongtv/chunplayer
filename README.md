@@ -4,10 +4,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 1.9.18 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.18/ChunbongPlayer_Setup_1.9.18.exe)
+### 👉 [춘봉플레이어 2.0.0 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.0/ChunbongPlayer_Setup_2.0.0.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v1.9.18/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.0/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -42,14 +42,30 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (1.9.18)
+## 🆕 이번 버전 (2.0.0)
+
+- ⚠️ 신청이 안 들어갔을 때 안내가 노래 창 자리에 떠요
+    - 예전엔 노래 창 위에 따로 겹쳐 떴는데, 이제 노래 창 전체가 잠깐 빨간 안내판으로 바뀌었다가 다시 돌아와요
+    - 여러 개가 한꺼번에 오면 하나씩 차례로 보여 줘요
+- ⭐ PRO에서는 재생창의 "CHUNPLAYER" 로고(오른쪽 위)와 "made by 춘봉"(오른쪽 아래)이 안 보여요
+- ✨ PRO 전용 새 디자인 4가지가 생겼어요 (관리 화면 → 꾸미기 → ✨ 디자인)
+    - 📼 카세트 테이프 — 라벨에 곡 제목, 테이프 릴이 빙글빙글
+    - 🎄 크리스마스 — 사탕 줄무늬 테두리, 반짝이는 전구, 내리는 눈, 산타 모자
+    - 📱 음악 앱 위젯 — 큰 유튜브 썸네일 + 깔끔한 카드 (배경색이 밝으면 흰색, 어두우면 검정)
+    - 👾 8비트 게임 — 도트 글씨, 게임 대화창, HP 바 진행 표시
+- 👑 오늘의 신청왕 (PRO)
+    - 오늘 신청곡을 가장 많이 넣은 시청자 1~3등을 노래 창에 잠깐 보여 줘요
+    - 정해진 분마다 (3·5·10·20·30분) + 1등이 바뀌면 "새로운 신청왕 등장!"
+    - 하루는 아침 6시에 새로 시작해요 · 관리 화면에서 켜기/끄기 · 지금 보여 주기 · 기록 지우기
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.9.18 업데이트**
 
 - ✏️ 대기 목록에 [✏️ 수정] 버튼이 생겼어요
     - 신청곡이 이름이 비슷한 다른 노래로 잘못 들어갔을 때, 지우지 않고 바로 고칠 수 있어요
     - 제목·가수를 고쳐서 다시 찾거나, 유튜브 링크를 붙여 넣으면 후보가 나와요 → [이걸로 바꾸기]
     - 순서 · 신청자 · 우선예약은 그대로, 틀 노래만 바뀌어요 (신청자 이름을 다시 적을 필요 없어요)
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.9.17 업데이트**
 
