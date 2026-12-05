@@ -4,10 +4,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.0.4 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.4/ChunbongPlayer_Setup_2.0.4.exe)
+### 👉 [춘봉플레이어 2.0.6 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.6/ChunbongPlayer_Setup_2.0.6.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.4/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.0.6/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,7 +62,24 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.0.4)
+## 🆕 이번 버전 (2.0.6)
+
+- 🪟 관리 화면을 닫아도 10분마다 저절로 다시 켜지던 문제를 고쳤어요
+    - 이제 관리 화면을 닫으면 유튜브 노래는 OBS 재생창에서 이어서 나와요 (창이 다시 안 떠요)
+    - 관리 화면을 다시 열면 노래가 자동으로 관리 화면 쪽으로 돌아가요
+    - 관리 화면도 OBS 재생창도 없을 때만 노래가 멈춰요
+    - 넘어갈 때 노래가 처음부터 다시 나오지 않고, 듣던 위치부터 이어서 나와요
+- 📴 방송이 꺼져 있으면 대기곡을 쉬어요
+    - 방송을 켜면 저절로 다시 나와요 · 직접 넣은 곡과 신청곡은 그대로 나와요
+    - 관리 화면 [📴 방송 꺼지면 쉬기] 버튼으로 끌 수 있어요 (방송 안 할 때도 노래 듣고 싶으면 끄기)
+- 🎯 신청곡 원곡을 더 정확하게 골라요
+    - 색소폰·피아노 같은 악기 연주 영상은 뒤로 미뤄요
+    - 트로트 버전 · Piano ver. · House Version 같은 다른 버전 영상도 뒤로 미뤄요
+    - 신청할 때 "피아노", "트로트 버전"처럼 직접 쓰면 그 영상을 골라요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.0.4 업데이트**
 
 - ⬛ OBS에서 노래 창 둘레에 검은 사각형이 생기던 문제를 고쳤어요
     - 일부 PC(그래픽카드)에서 노래 창이 가만히 있을 때 바깥에 검은 네모 테두리가 보이고, 창이 나타나거나 사라지는 순간에만 투명하게 보였어요
@@ -75,8 +92,6 @@
     - 이제 재생 창에서는 노래 창이 불투명하게 나오고, 바깥 빛번짐은 꺼져요 (OBS·URL 소스는 그대로 투명)
     - 창 캡처는 원래 배경이 투명해질 수 없어서 초록 배경 → 프릭샷 [크로마키]로 빼는 방식이에요 (관리 화면에 안내를 더 잘 보이게 적었어요)
     - 초록이 들어간 디자인·색이면 [재생 창 옵션]에 chroma=magenta 를 넣으면 배경이 분홍으로 바뀌어요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.0.3 업데이트**
 
