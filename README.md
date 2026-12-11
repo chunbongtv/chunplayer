@@ -4,10 +4,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.1.6 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.1.6/ChunbongPlayer_Setup_2.1.6.exe)
+### 👉 [춘봉플레이어 2.1.8 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.1.8/ChunbongPlayer_Setup_2.1.8.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.1.6/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.1.8/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,12 +62,25 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.1.6)
+## 🆕 이번 버전 (2.1.8)
+
+- 🔧 SOOP 공식 API로 채팅 · 후원을 받는 방식을 준비했어요
+    - 아직 시험 중이라 지금은 꺼져 있어요 — 평소 쓰는 데는 달라지는 게 없어요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.1.7 업데이트**
+
+- 🔒 신청곡을 마감하면 재생창에 크게 알려요
+    - [신청곡 마감하기]를 누르는 순간 노래 창이 6초 동안 빨간 "신청곡 마감!" 안내로 바뀌어요 (남은 대기곡 수도 같이 나와요)
+    - 마감 중에는 노래 창 위에 "🔒 신청 마감" 딱지가 계속 붙어 있어요 (예전엔 대기곡이 나올 때만 표시됐어요)
+    - 다시 받기를 누르면 초록색 "신청곡 다시 받아요!" 안내가 4초 떠요
+    - 큰 안내를 끄고 싶으면 재생창 주소 뒤에 &closefx=0 을 붙이면 돼요 (딱지는 그대로 보여요)
+
+**2.1.6 업데이트**
 
 - 🔎 애니·드라마 이름으로 신청해도 풀버전이 나와요 (예: "체인소맨 킥백")
     - 예전엔 1분 30초짜리 오프닝 영상이 골라져서 노래가 중간에 끝났어요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.1.5 업데이트**
 
