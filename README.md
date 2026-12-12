@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.1.8 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.1.8/ChunbongPlayer_Setup_2.1.8.exe)
+### 👉 [춘봉플레이어 2.1.9 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.1.9/ChunbongPlayer_Setup_2.1.9.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.1.8/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.1.9/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,12 +62,21 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.1.8)
+## 🆕 이번 버전 (2.1.9)
+
+- 🎯 다른 가수가 다시 부른 영상이 원곡을 제치던 문제를 고쳤어요
+    - 예) "중독된사랑 조장혁" 신청에 성시경 채널의 "중독된 사랑 (With.조장혁)" 이 나오던 것 → 조장혁 원곡
+    - 옛날 음악 방송 무대 영상(제목에 20000708 같은 날짜)도 원곡보다 뒤로 가요
+- 🔧 신청 개수를 못 바꿨을 때 왜 안 됐는지 제대로 알려 줘요
+    - 예전엔 "저장했어요 ✅"에 바로 덮여서, 안 바뀐 걸 모르고 지나갔어요
+    - 우선예약 개수는 일반 신청 개수보다 많아야 해요 — 일반을 올릴 땐 우선예약도 같이 올려 주세요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.1.8 업데이트**
 
 - 🔧 SOOP 공식 API로 채팅 · 후원을 받는 방식을 준비했어요
     - 아직 시험 중이라 지금은 꺼져 있어요 — 평소 쓰는 데는 달라지는 게 없어요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.1.7 업데이트**
 
