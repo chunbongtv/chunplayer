@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.2.1 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.1/ChunbongPlayer_Setup_2.2.1.exe)
+### 👉 [춘봉플레이어 2.2.2 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.2/ChunbongPlayer_Setup_2.2.2.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.1/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.2/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,15 +62,26 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.2.1)
+## 🆕 이번 버전 (2.2.2)
+
+- 🔧 대기곡이 끝없이 넘어가기만 하던 문제를 고쳤어요
+    - 대기곡이 전부 재생이 안 되면(유튜브 오류 150) 1초에 몇 번씩 다음 곡으로 넘기기만 했어요
+    - 이제 대기곡이 3번 연달아 막히면 잠깐 쉬었다가(1분 → 2분 → … 최대 30분) 다시 틀어 봐요
+    - 쉬는 동안에도 신청곡은 그대로 받아요 · [건너뛰기]나 [대기곡 다시 불러오기]를 누르면 바로 다시 틀어 봐요
+    - 곡이 한 번이라도 제대로 나오면 쉬는 건 바로 풀려요
+- 🔧 영상 탓이 아닌데 '막힌 영상'으로 기억해 버리던 문제를 고쳤어요
+    - 곡이 한 번도 안 나온 채 6번 연달아 막히면 영상이 아니라 재생 화면(OBS · 인터넷 · 유튜브) 쪽 문제로 보고 기억하지 않아요
+    - 이럴 땐 OBS 의 재생창 소스를 새로고침해 보세요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.2.1 업데이트**
 
 - 🎯 도전미션에 쏜 별풍선으로도 노래를 신청할 수 있어요
     - 도전미션에 별풍선을 걸면 그냥 쏜 별풍선과 똑같이 신청권이 생겨요 (개수 기준 · 우선예약 기준도 같아요)
     - 끄고 싶으면: 관리 화면 → 설정 → [도전미션 별풍선으로도 신청] 체크를 풀어요
     - 테스트: 관리 화면의 [① 가짜 도전미션 별풍선 보내기] 버튼
     - 대결미션은 해당하지 않아요 (도전미션만)
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.2.0 업데이트**
 
