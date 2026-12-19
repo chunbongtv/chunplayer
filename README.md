@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.2.2 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.2/ChunbongPlayer_Setup_2.2.2.exe)
+### 👉 [춘봉플레이어 2.2.3 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.3/ChunbongPlayer_Setup_2.2.3.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.2/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.3/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,7 +62,19 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.2.2)
+## 🆕 이번 버전 (2.2.3)
+
+- 🎀 재생창 디자인 9가지를 새로 넣었어요 — "큐트 시리즈" (크리스마스 3가지 + 귀여운 디자인 6가지 · ⭐ PRO)
+    - 관리 화면 → 🎨 화면 꾸미기 → 📐 모양 · 디자인 에서 "🎀 큐트 시리즈" 줄 아래에 있어요
+    - 크리스마스: 🎅 캔디케인 크리스마스(지팡이 사탕 줄무늬 테두리 · 산타 모자) · ⛄ 눈사람 겨울밤(눈 내리는 밤하늘) · 🦌 루돌프(반짝이는 빨간 코)
+    - 귀여운 디자인: 🍓 딸기우유 · 🧸 곰돌이 · 🐱 냥냥 · 🐰 토끼 · 🐥 병아리 · ☁️ 뭉게구름
+    - 곰돌이 · 냥냥 · 토끼는 왼쪽 그림 칸 위에 귀가 달려요 · 뭉게구름은 구름이 둥실 떠가요
+    - 가로형에서는 디자인마다 전용 배치, 세로형 · 심플형 · 미니형에서는 색 · 테두리 · 칸 모양에 눈 · 반짝이가 입혀져요
+    - 예전 🎄 크리스마스 디자인과 골라 둔 설정은 그대로예요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.2.2 업데이트**
 
 - 🔧 대기곡이 끝없이 넘어가기만 하던 문제를 고쳤어요
     - 대기곡이 전부 재생이 안 되면(유튜브 오류 150) 1초에 몇 번씩 다음 곡으로 넘기기만 했어요
@@ -72,8 +84,6 @@
 - 🔧 영상 탓이 아닌데 '막힌 영상'으로 기억해 버리던 문제를 고쳤어요
     - 곡이 한 번도 안 나온 채 6번 연달아 막히면 영상이 아니라 재생 화면(OBS · 인터넷 · 유튜브) 쪽 문제로 보고 기억하지 않아요
     - 이럴 땐 OBS 의 재생창 소스를 새로고침해 보세요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.2.1 업데이트**
 
