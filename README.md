@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.2.4 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.4/ChunbongPlayer_Setup_2.2.4.exe)
+### 👉 [춘봉플레이어 2.2.5 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.5/ChunbongPlayer_Setup_2.2.5.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.4/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.5/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,14 +62,27 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.2.4)
+## 🆕 이번 버전 (2.2.5)
+
+- 🎧 대기곡(신청곡이 없을 때 나오는 노래)은 가급적 스튜디오 원곡만 나오게 했어요
+    - 라이브 · 콘서트 · 공연 · 음악 방송 무대 · 예능에서 부른 영상은 함성 · 박수 소리가 섞여서 대기곡으로는 안 틀어요
+    - 제목의 "(Live)" "[뮤직뱅크]" 같은 표시, 방송 날짜(예: KBS 261113 방송), 채널 이름(KBS Kpop · 딩고 등)을 보고 가려내요
+    - 직캠 · 노래방 반주 · 리액션 영상도 같이 빼요
+    - 커버곡은 함성 소리가 없어서 그대로 나와요 (라이브로 부른 커버만 빼요)
+    - 원곡 음원(Topic 채널)과 공식 MV 는 곡 이름에 Live 같은 말이 들어 있어도 그대로 나와요
+    - 예전 신청곡을 대기곡으로 다시 틀 때도 똑같이 가려요 (신청곡 기록은 지우지 않아요)
+    - 틀 수 있는 원곡이 모자랄 때는 대기곡이 끊기지 않게 그때만 라이브 영상도 틀어요
+    - 대기곡목록.txt 에 링크로 적은 곡은 그대로 틀고, 제목으로 적은 곡만 원곡을 먼저 골라요
+    - 시청자가 신청한 곡은 달라지는 게 없어요 (라이브 영상을 신청하면 그대로 나와요)
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.2.4 업데이트**
 
 - ⚡ 방송 화면(재생창 · 배너)을 더 가볍게 했어요
     - 예전엔 관리 화면에만 필요한 정보(최근 기록 · 설정 등)까지 재생창에 같이 보내서, 기록 한 줄만 늘어도 재생창이 다시 일했어요
     - 이제 재생창 · 배너에는 화면에 필요한 정보만 보내요 (라이선스 키도 방송 화면 쪽으로는 안 가요)
     - 쓰는 방법은 달라지는 게 없어요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.2.3 업데이트**
 
