@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.2.3 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.3/ChunbongPlayer_Setup_2.2.3.exe)
+### 👉 [춘봉플레이어 2.2.4 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.4/ChunbongPlayer_Setup_2.2.4.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.3/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.4/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,7 +62,16 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.2.3)
+## 🆕 이번 버전 (2.2.4)
+
+- ⚡ 방송 화면(재생창 · 배너)을 더 가볍게 했어요
+    - 예전엔 관리 화면에만 필요한 정보(최근 기록 · 설정 등)까지 재생창에 같이 보내서, 기록 한 줄만 늘어도 재생창이 다시 일했어요
+    - 이제 재생창 · 배너에는 화면에 필요한 정보만 보내요 (라이선스 키도 방송 화면 쪽으로는 안 가요)
+    - 쓰는 방법은 달라지는 게 없어요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.2.3 업데이트**
 
 - 🎀 재생창 디자인 9가지를 새로 넣었어요 — "큐트 시리즈" (크리스마스 3가지 + 귀여운 디자인 6가지 · ⭐ PRO)
     - 관리 화면 → 🎨 화면 꾸미기 → 📐 모양 · 디자인 에서 "🎀 큐트 시리즈" 줄 아래에 있어요
@@ -71,8 +80,6 @@
     - 곰돌이 · 냥냥 · 토끼는 왼쪽 그림 칸 위에 귀가 달려요 · 뭉게구름은 구름이 둥실 떠가요
     - 가로형에서는 디자인마다 전용 배치, 세로형 · 심플형 · 미니형에서는 색 · 테두리 · 칸 모양에 눈 · 반짝이가 입혀져요
     - 예전 🎄 크리스마스 디자인과 골라 둔 설정은 그대로예요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.2.2 업데이트**
 
