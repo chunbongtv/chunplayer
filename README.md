@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.2.9 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.9/ChunbongPlayer_Setup_2.2.9.exe)
+### 👉 [춘봉플레이어 2.3.0 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.0/ChunbongPlayer_Setup_2.3.0.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.2.9/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.0/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,7 +62,19 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.2.9)
+## 🆕 이번 버전 (2.3.0)
+
+- 🎟 시청자가 채팅에 !신청권 을 치면 남은 신청권을 알려 줘요
+    - 방송 화면 노래 창에 "🎟 남은 신청권 · 일반 1곡 · ⚡ 우선예약 1곡 · 23분 안에 !제목 가수 로 신청해 주세요" 가 잠깐 떠요
+    - !내신청권 · !신청권확인 · !티켓 도 같아요 · 신청권을 쓰지 않아요
+    - 신청권이 없는 사람이 치면 아무 반응 안 해요 · 여러 명이 연달아 쳐도 4초에 한 번만 떠요
+- 🎟 관리 화면에 "신청권 남은 시청자" 칸이 생겼어요
+    - 방송 탭 → 대기 목록 아래 · 후원했는데 아직 신청 안 한 사람과 남은 곡 수 · 남은 시간이 보여요
+    - 곧 끝나는 사람이 위에 와요 (5분 안 남으면 빨간색) · 아무도 없으면 칸이 숨어요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.2.9 업데이트**
 
 - 📝 오늘 나온 신청곡을 한 번에 복사할 수 있어요
     - 관리 화면 → 방송 탭 → 📝 오늘 나온 신청곡 [열기] → [📋 복사]
@@ -75,8 +87,6 @@
     - 예) youtu.be/xxxx?t=45 → 0:45 부터 · &t=1m30s · ?start=90 도 알아봐요
     - 전주가 긴 곡 · 라이브 영상에서 노래 부분만 신청할 때 좋아요
     - 끝나기 10초 전보다 뒤를 가리키는 시간은 무시하고 처음부터 틀어요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.2.8 업데이트**
 
