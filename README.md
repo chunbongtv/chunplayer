@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.3.7 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.7/ChunbongPlayer_Setup_2.3.7.exe)
+### 👉 [춘봉플레이어 2.3.8 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.8/ChunbongPlayer_Setup_2.3.8.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.7/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.8/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,15 +62,22 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.3.7)
+## 🆕 이번 버전 (2.3.8)
+
+- 🚨 숲 로그인이 안 되어 있으면 관리 화면 맨 위에 크게 알려 줘요
+    - 로그인하지 않으면 채팅 · 별풍선 · 신청곡을 받지 못하는데, 작은 글씨로만 나와서 모르고 지나가던 것 고침
+    - 경고에 있는 [숲 로그인] 을 눌러 방송하는 계정으로 한 번만 로그인하면 돼요 · 로그에도 남아요
+- 설정의 숲 로그인 주소 붙여 넣는 칸은 로그인이 필요할 때만 보여요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.3.7 업데이트**
 
 - ⏸ 유튜브 영상을 눌러서 멈춘 노래가 저절로 다시 나오던 문제를 고쳤어요
     - 영상에서 멈추면 프로그램도 [일시정지]가 돼요 · 관리 화면을 닫거나 새로 열어도 멈춘 채로 있어요
     - 다시 들으려면 영상의 ▶ 나 [▶ 다시 재생] 을 누르면 돼요 (듣던 곳부터 이어서)
     - 관리 화면에서 다른 페이지로 갔다가 돌아오면 가끔 노래가 안 나오던 것도 고쳤어요
     - 직접 멈췄는데 "브라우저가 자동 재생을 막았어요" 라고 나오던 것도 고쳤어요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.3.6 업데이트**
 
