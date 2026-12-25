@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.3.6 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.6/ChunbongPlayer_Setup_2.3.6.exe)
+### 👉 [춘봉플레이어 2.3.7 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.7/ChunbongPlayer_Setup_2.3.7.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.6/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.7/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,7 +62,17 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.3.6)
+## 🆕 이번 버전 (2.3.7)
+
+- ⏸ 유튜브 영상을 눌러서 멈춘 노래가 저절로 다시 나오던 문제를 고쳤어요
+    - 영상에서 멈추면 프로그램도 [일시정지]가 돼요 · 관리 화면을 닫거나 새로 열어도 멈춘 채로 있어요
+    - 다시 들으려면 영상의 ▶ 나 [▶ 다시 재생] 을 누르면 돼요 (듣던 곳부터 이어서)
+    - 관리 화면에서 다른 페이지로 갔다가 돌아오면 가끔 노래가 안 나오던 것도 고쳤어요
+    - 직접 멈췄는데 "브라우저가 자동 재생을 막았어요" 라고 나오던 것도 고쳤어요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.3.6 업데이트**
 
 - 📴 방송이 꺼지면 남은 신청곡도 같이 쉬어요
     - 방송이 끝날 때 남아 있던 신청곡이, 다음에 OBS 나 관리 화면을 켜는 순간 저절로 나오던 문제를 고쳤어요
@@ -70,8 +80,6 @@
     - 방송 전에 직접 넣은 곡은 지금처럼 바로 나와요 · 쉬는 곡을 지금 듣고 싶으면 [건너뛰기]
     - 예전처럼 쉬지 않게 하려면 관리 화면 → [📴 방송 꺼지면 쉬기] 를 끄면 돼요
 - 🖱 오른쪽 아래 아이콘을 더블클릭하면 관리 화면이 여러 개 열리던 것 고침
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.3.5 업데이트**
 
