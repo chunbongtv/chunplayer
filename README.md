@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.3.2 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.2/ChunbongPlayer_Setup_2.3.2.exe)
+### 👉 [춘봉플레이어 2.3.5 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.5/ChunbongPlayer_Setup_2.3.5.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.2/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.5/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,13 +62,21 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.3.2)
+## 🆕 이번 버전 (2.3.5)
+
+- 🔑 숲 공식 API 로 채팅 · 별풍선을 받아요
+    - 관리 화면 → 설정 → [숲 로그인] 을 눌러 방송하는 계정으로 한 번만 로그인해 주세요 (비밀번호는 숲 공식 화면에만 넣어요)
+    - 로그인하기 전에는 채팅 · 별풍선을 받을 수 없어요
+    - 관리 화면이나 OBS 재생창 중 하나는 열려 있어야 해요
+- 📄 개인정보처리방침에 숲 공식 로그인 내용을 더 자세히 적었어요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.3.2 업데이트**
 
 - ⚡ 관리 화면이 가벼워졌어요
     - 상태가 바뀔 때마다 재생창 디자인 버튼 55개를 새로 만들던 것 고침 → 디자인을 누르는 순간 클릭이 씹히던 일이 없어져요
     - 최근 기록 칸은 내용이 바뀔 때만 다시 써요 (드래그해서 복사하던 게 중간에 풀리지 않아요)
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.3.1 업데이트**
 
