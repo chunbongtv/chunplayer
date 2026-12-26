@@ -2,10 +2,10 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉플레이어 2.3.8 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.8/ChunbongPlayer_Setup_2.3.8.exe)
+### 👉 [춘봉플레이어 2.3.9 설치 파일 받기](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.9/ChunbongPlayer_Setup_2.3.9.exe)
 
 - ▶ [유튜브 재생 방식 · 소리 설정 안내](docs/youtube.md) — 유튜브 노래는 관리 화면의 유튜브 공식 재생기에서 재생돼요
-- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.8/ChunbongPlayer_Manual.zip)
+- 📚 [그림 설명서 한꺼번에 받기 (zip)](https://github.com/chunbongtv/chunplayer/releases/download/v2.3.9/ChunbongPlayer_Manual.zip)
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunplayer/releases)
 
 > ⚠️ **라이선스 키가 있어야 쓸 수 있어요.** 키는 **디스코드 `chunbongtv`** 로 SOOP 아이디와 함께 문의해 주세요.
@@ -62,14 +62,21 @@
 
 👉 [무료 · PRO 자세히 보기](docs/premium.md)
 
-## 🆕 이번 버전 (2.3.8)
+## 🆕 이번 버전 (2.3.9)
+
+- 📜 재생창의 긴 글자가 잘린 채 멈춰 있던 문제를 고쳤어요
+    - 디자인이나 모양을 바꾸면 곡 제목 · 다음 곡 · 신청자 글자가 안 흐르던 것 고침 (바꾸는 즉시 다시 맞춰요)
+    - 글꼴이 늦게 불러와져도 다음 곡 줄을 다시 맞춰요
+- 곡 제목 아래 가수 이름도 길면 옆으로 흘러가요 (짧으면 예전처럼 가만히 있어요)
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**2.3.8 업데이트**
 
 - 🚨 숲 로그인이 안 되어 있으면 관리 화면 맨 위에 크게 알려 줘요
     - 로그인하지 않으면 채팅 · 별풍선 · 신청곡을 받지 못하는데, 작은 글씨로만 나와서 모르고 지나가던 것 고침
     - 경고에 있는 [숲 로그인] 을 눌러 방송하는 계정으로 한 번만 로그인하면 돼요 · 로그에도 남아요
 - 설정의 숲 로그인 주소 붙여 넣는 칸은 로그인이 필요할 때만 보여요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **2.3.7 업데이트**
 
